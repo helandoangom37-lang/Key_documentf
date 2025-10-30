@@ -1,0 +1,30 @@
+.div1{
+    
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+a{
+    color:#013A33;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    text-align: middle;
+
+
+}
+
+a:hover{
+    color:#012823 ;
+    text-decoration: underline;
+}
+
+.paragraphs{
+    width:90%;
+    max-width: 800px;
+    margin:auto;
+    
+
+}
+
+

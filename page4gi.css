@@ -1,0 +1,28 @@
+a{
+    display:block;/*new line for anchor tag*/
+    
+    margin-bottom: 10px;
+    color:#013A33;
+    text-decoration: none;
+    font-size:15px;
+    color: #013A33;
+    
+
+
+}
+
+.div1{
+    font-size: 30px;
+    margin-bottom:20px ;
+}
+
+.screen{
+    width:90%;
+    max-width:800px;
+    margin:auto;
+}
+
+a.hover{
+    color:#012823;
+    text-decoration: underline;
+}

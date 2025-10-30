@@ -1,0 +1,26 @@
+.div1{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+a{
+    
+    text-decoration: none;
+    color:#034840;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    margin-bottom:15px;
+
+}
+
+a:hover{
+
+    color:#032823;
+    text-decoration: underline;
+}
+
+.screen{
+    width:90%;
+    max-width: 800px;
+    margin-left:10%;
+}
